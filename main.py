@@ -211,7 +211,7 @@ def draw_scene(img):
          fill=BUBBLE, outline=INK, width=4 * SS)
     d.rectangle((706 * SS, by1 - 6 * SS, 792 * SS, by1 + 6 * SS), fill=BUBBLE)
     lines = ["I have no idea", "what you're talking", "about. I was asleep!"]
-    fnt = font(30 * SS, bold=True)
+    fnt = font(28 * SS, bold=True)
     ty = by0 + 26 * SS
     for line in lines:
         tw = d.textlength(line, font=fnt)
